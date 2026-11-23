@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WWF - Planning des Événements</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>WWF - Planning des Événements</h1>
+
+        <div class="event" data-title="Conférence sur la Biodiversité" data-description="Discussion sur l'importance de la biodiversité et les actions pour la préserver." data-time="10:00 - 12:00">
+            <img src="https://via.placeholder.com/150" alt="Conférence sur la Biodiversité" class="event-image">
+            <div class="event-details">
+                <div class="event-title">Conférence sur la Biodiversité</div>
+                <div class="event-time">10:00 - 12:00</div>
+            </div>
+        </div>
+
+        <div class="event" data-title="Atelier Éco-Responsable" data-description="Apprenez à réduire votre empreinte écologique avec des gestes simples." data-time="14:00 - 16:00">
+            <img src="https://via.placeholder.com/150" alt="Atelier Éco-Responsable" class="event-image">
+            <div class="event-details">
+                <div class="event-title">Atelier Éco-Responsable</div>
+                <div class="event-time">14:00 - 16:00</div>
+            </div>
+        </div>
+
+        <div class="event" data-title="Soirée de Sensibilisation" data-description="Une soirée dédiée à sensibiliser sur les défis environnementaux." data-time="18:00 - 20:00">
+            <img src="https://via.placeholder.com/150" alt="Soirée de Sensibilisation" class="event-image">
+            <div class="event-details">
+                <div class="event-title">Soirée de Sensibilisation</div>
+                <div class="event-time">18:00 - 20:00</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="eventModal">
+        <div class="modal-content">
+            <div class="modal-header" id="modalTitle"></div>
+            <div class="modal-body" id="modalDescription"></div>
+            <div class="modal-time" id="modalTime"></div>
+            <div class="close-btn">
+                <button id="closeModal">Fermer</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

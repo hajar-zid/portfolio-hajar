@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Association WWF - Accueil</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="module.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <nav>
+        <ul class="menu">
+            <li><a href="index.html">Accueil</a></li>
+            <li class="dropdown">
+                <a href="#">Présentation</a>
+                <ul class="dropdown-content">
+                    <li><a href="association.html">Association</a></li>
+                </ul>
+            </li>
+            <li class="dropdown">
+                <a href="#">Galerie Photo</a>
+                <ul class="dropdown-content">
+                    <li><a href="galerie_photo.html">Photos</a></li>
+                </ul>
+            </li>
+            <li class="dropdown">
+                <a href="contact.html">Contact</a>
+                <ul class="dropdown-content">
+                    <li><a href="contact.html">Contactez-nous</a></li>
+                </ul>
+            </li>
+            <li><a href="inscription.html">S'inscrire</a></li>
+            <li><a href="planning.html">Planning</a></li>
+        </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="accueil" class="invisible">
+      <div class="welcome-container">
+        <h1>Bienvenue chez WWF</h1>
+        <p>
+          Le WWF (World Wide Fund for Nature) est une organisation internationale dédiée à la conservation de la nature et à la protection de la biodiversité.
+          Notre mission est de préserver les habitats naturels, de lutter contre le changement climatique et de promouvoir un développement durable.
+        </p>
+        <a href="https://www.wwf.fr" target="_blank" class="cta-button">En savoir plus</a>
+      </div>
+    </section>
+
+    <section class="missions">
+      <div class="container">
+        <h2>Nos Missions</h2>
+        <div class="mission-list">
+          <div class="mission-item" data-info="Sauvegarde des espèces menacées.">
+            <i class="fas fa-paw"></i>
+            <h3>Conservation des espèces</h3>
+            <p>Nous œuvrons pour la sauvegarde des espèces en danger dans le monde entier.</p>
+          </div>
+          <div class="mission-item" data-info="Protection des forêts, océans et écosystèmes.">
+            <i class="fas fa-tree"></i>
+            <h3>Protection des écosystèmes</h3>
+            <p>Nos efforts sont consacrés à préserver les forêts, océans et autres habitats naturels.</p>
+          </div>
+          <div class="mission-item" data-info="Sensibilisation à un avenir durable.">
+            <i class="fas fa-recycle"></i>
+            <h3>Sensibilisation écologique</h3>
+            <p>Éduquer et inspirer des actions pour un avenir plus durable.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="passion">
+      <div class="passion-container">
+        <h2>Nos Valeurs</h2>
+        <div class="passion-list">
+          <div class="passion-item" data-info="Conservation des habitats naturels pour l'avenir.">
+            <i class="fas fa-leaf"></i>
+            <h3>Conservation de la Nature</h3>
+            <p>Protéger les habitats naturels pour garantir un avenir durable.</p>
+          </div>
+          <div class="passion-item" data-info="Protection des ressources naturelles pour préserver la biodiversité.">
+            <i class="fas fa-water"></i>
+            <h3>Préservation des Ressources</h3>
+            <p>Lutter contre la perte de biodiversité en protégeant les ressources naturelles.</p>
+          </div>
+          <div class="passion-item" data-info="Changer les mentalités pour un monde plus vert.">
+            <i class="fas fa-globe"></i>
+            <h3>Changer le Monde</h3>
+            <p>Sensibiliser le public aux enjeux environnementaux pour un avenir plus vert.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="lightbox" class="lightbox">
+    <div class="lightbox-content">
+      <span class="close">&times;</span>
+      <img id="lightbox-image" src="" alt="Mission" />
+      <p id="lightbox-description"></p>
+    </div>
+  </div>
+
+</body>
+</html>

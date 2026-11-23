@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galerie - WWF</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav>
+        <ul class="menu">
+            <li><a href="index.html">Accueil</a></li>
+            <li class="dropdown">
+                <a href="#">Présentation</a>
+                <ul class="dropdown-content">
+                    <li><a href="association.html">Association</a></li>
+                </ul>
+            </li>
+            <li class="dropdown">
+                <a href="#">Galerie Photo</a>
+                <ul class="dropdown-content">
+                    <li><a href="galerie_photo.html">Photos</a></li>
+                </ul>
+            </li>
+            <li class="dropdown">
+                <a href="contact.html">Contact</a>
+                <ul class="dropdown-content">
+                    <li><a href="contact.html">Contactez-nous</a></li>
+                </ul>
+            </li>
+            <li class="dropdown">
+                <a href="inscription.html">S'inscrire</a>
+                <ul class="dropdown-content">
+                    <li><a href="inscription.html">Inscription</a></li>
+                </ul>
+            </li>
+            <li class="dropdown">
+                <a href="planning.html">Planning</a>
+                <ul class="dropdown-content">
+                    <li><a href="planning.html">Planning</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+  </header>
+
+  <main>
+      <div class="gallery-container">
+          <div class="gallery-item" data-info="Cet animal est en voie de disparition actuellement.">
+              <img src="image1.png" alt="Description de la photo 1" class="gallery-thumbnail">
+              <p class="image-description">Cet animal est en voie de disparition actuellement.</p>
+          </div>
+          <div class="gallery-item" data-info="Cette image représente la beauté de la nature ainsi que de l'environnement.">
+              <img src="image2.png" alt="Description de la photo 2" class="gallery-thumbnail">
+              <p class="image-description">Cette image représente la beauté de la nature ainsi que de l'environnement.</p>
+          </div>
+          <div class="gallery-item" data-info="La préservation de l'environnement est essentielle mais surtout importante.">
+              <img src="image3.png" alt="Description de la photo 3" class="gallery-thumbnail">
+              <p class="image-description">La préservation de l'environnement est essentielle mais surtout importante.</p>
+          </div>
+      </div>
+
+      <div id="lightbox" class="lightbox">
+          <div class="lightbox-content">
+              <span class="close">&times;</span>
+              <img id="lightbox-image" src="" alt="Image en grand">
+              <p id="lightbox-description"></p>
+          </div>
+      </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

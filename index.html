@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hajar Zidouli | Portfolio BTS SIO SLAM</title>
+    <link rel="stylesheet" href="styles/styles.css?v=violet-theme-20261123">
+</head>
+<body class="home-page">
+
+    <header>
+        <nav aria-label="Navigation principale">
+            <ul class="menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li class="dropdown">
+                    <a href="bts.html">Parcours &#9662;</a>
+                    <ul class="dropdown-content">
+                        <li><a href="bts.html">À propos et parcours</a></li>
+                        <li><a href="experience.html">Expérience professionnelle</a></li>
+                        <li><a href="competences.html">Compétences</a></li>
+                    </ul>
+                </li>
+                <li><a href="index.html#projets">Mes projets</a></li>
+                <li><a href="passion.html">Mes passions</a></li>
+                <li><a href="veille_technologique.html">Veille technologique</a></li>
+                <li class="dropdown">
+                    <a href="cv.html">CV / Contact &#9662;</a>
+                    <ul class="dropdown-content">
+                        <li><a href="cv.html">Consulter mon CV</a></li>
+                        <li><a href="contact.html">Me contacter</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        
+        <section id="accueil">
+            <div class="container">
+                <div class="home-copy">
+                    <p class="home-eyebrow">Portfolio — BTS SIO, option SLAM</p>
+                    <h1>Bonjour,<br>Je suis Hajar Zidouli.</h1>
+                    <h2>Étudiante en BTS SIO, option SLAM, je m’intéresse au développement web et à la création de projets numériques.</h2>
+                    <p>
+                        Après un bac STMG, option mercatique, j’ai choisi de poursuivre
+                        mon parcours dans l’informatique. À travers ce portfolio, je vous
+                        présente mon parcours et les projets que j’ai réalisés pendant
+                        ma formation, en cours comme en stage.
+                    </p>
+                    <p class="home-actions">
+                        <a href="#projets">Découvrir mes projets</a>
+                        <a href="bts.html">Mon parcours</a>
+                        <a href="cv.html">Consulter mon CV</a>
+                    </p>
+                </div>
+                <aside class="home-profile-panel" aria-label="Mon profil">
+                    <p class="profile-panel-label">Mon profil</p>
+                    <p class="profile-panel-title">Développement<br>et idées concrètes.</p>
+                    <p>Étudiante en deuxième année de BTS SIO, option SLAM.</p>
+                    <span class="profile-panel-tag">Web · Applications · Projets</span>
+                </aside>
+            </div>
+        </section>
+
+        <section id="projets" class="projects-preview" aria-labelledby="projects-title">
+            <p class="home-eyebrow">Sélection</p>
+            <h2 id="projects-title">Mes projets</h2>
+            <p class="projects-intro">
+                Découvrez mes projets personnels ainsi qu’Activ Sport, réalisé pendant mon stage.
+            </p>
+            <div class="project-grid">
+                <article class="project-card">
+                    <img class="project-card-image" src="influfoot.png" alt="Page d’accueil du portfolio INFLUfoot" loading="lazy">
+                    <div class="project-card-content">
+                        <p class="project-type">Projet personnel</p>
+                        <h3>INFLUfoot</h3>
+                        <p>
+                            Je crée du contenu autour du football marocain.
+                            J’ai conçu ce portfolio pour présenter mon projet et
+                            mes réalisations à d’autres médias.
+                        </p>
+                        <p>Le site est déployé sur Vercel.</p>
+                        <a class="project-link" href="https://portfolio-influfoot.vercel.app/" target="_blank" rel="noopener noreferrer">
+                            Visiter le portfolio
+                        </a>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <img class="project-card-image" src="activ-sport.png" alt="Capture d’écran du site Activ Sport réalisé pendant mon stage" loading="lazy">
+                    <div class="project-card-content">
+                        <p class="project-type">Projet de stage</p>
+                        <h3>Activ Sport</h3>
+                        <p>
+                            Site de coaching sportif réalisé pendant mon stage l’année dernière,
+                            pour présenter les offres et le coaching personnalisé d’Activ Sport.
+                        </p>
+                        <a class="project-link" href="https://www.activsport.fr/" target="_blank" rel="noopener noreferrer">
+                            Visiter le site
+                        </a>
+                    </div>
+                </article>
+                <article class="project-card project-card-personal">
+                    <img class="project-card-image" src="oukhty-creations.png" alt="Exemples des créations Oukhty Création" loading="lazy">
+                    <div class="project-card-content">
+                        <p class="project-type">Projet personnel</p>
+                        <h3>Oukhty Création</h3>
+                        <p>
+                            Site créé pour aider ma sœur à présenter son activité,
+                            ses créations, ses tarifs et les avis de ses clientes.
+                        </p>
+                        <p>
+                            J’ai conçu et développé le site, organisé ses pages et
+                            mis en place un formulaire de demande de commande.
+                        </p>
+                        <p>Site déployé sur Vercel et accessible en ligne.</p>
+                        <a class="project-link" href="https://oukhtycreation.vercel.app/" target="_blank" rel="noopener noreferrer">
+                            Visiter le site
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
