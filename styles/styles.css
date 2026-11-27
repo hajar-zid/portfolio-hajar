@@ -702,10 +702,43 @@ main {
     height: 44px;
     flex: 0 0 44px;
     place-items: center;
-    background: var(--accent-soft);
     border-radius: 50%;
-    color: var(--accent-hover);
-    font-weight: 700;
+}
+
+.social-logo {
+    display: block;
+    width: 24px;
+    height: 24px;
+}
+
+.social-avatar-tiktok {
+    overflow: hidden;
+    background: #080808;
+    color: #ffffff;
+}
+
+.tiktok-shadow-cyan {
+    fill: #25f4ee;
+    transform: translate(-1px, 0);
+}
+
+.tiktok-shadow-pink {
+    fill: #fe2c55;
+    transform: translate(1px, 0);
+}
+
+.tiktok-note {
+    fill: #ffffff;
+}
+
+.social-avatar-instagram {
+    background: linear-gradient(135deg, #7d36b6, #e1306c 58%, #f9a23b);
+    color: #ffffff;
+}
+
+.social-avatar-linkedin {
+    background: #0a66c2;
+    color: #ffffff;
 }
 
 .social-platform {
