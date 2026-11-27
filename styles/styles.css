@@ -714,6 +714,7 @@ main {
 .social-avatar-tiktok {
     overflow: hidden;
     background: #080808;
+    border-radius: 11px;
     color: #ffffff;
 }
 
@@ -733,11 +734,13 @@ main {
 
 .social-avatar-instagram {
     background: linear-gradient(135deg, #7d36b6, #e1306c 58%, #f9a23b);
+    border-radius: 11px;
     color: #ffffff;
 }
 
 .social-avatar-linkedin {
     background: #0a66c2;
+    border-radius: 11px;
     color: #ffffff;
 }
 
